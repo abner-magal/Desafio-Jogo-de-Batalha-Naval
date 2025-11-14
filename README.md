@@ -37,11 +37,16 @@ Desafio-Jogo-de-Batalha-Naval/
 │   │
 │   └── Execução do Desafio/
 │       ├── nivel_novato/
-│       │   ├── batalha_naval_novato.c          # Implementação nível 1
+│       │   ├── batalha_naval_novato.c          # Implementação nível 1 ✅
 │       │   └── Makefile                        # Build system nível 1
 │       │
-│       ├── nivel_aventureiro/                  # (Em desenvolvimento)
-│       └── nivel_mestre/                       # (Em desenvolvimento)
+│       ├── nivel_aventureiro/
+│       │   ├── batalha_naval_aventureiro.c     # Implementação nível 2 ✅
+│       │   └── Makefile                        # Build system nível 2
+│       │
+│       └── nivel_mestre/
+│           ├── batalha_naval_mestre.c          # Implementação nível 3 ✅
+│           └── Makefile                        # Build system nível 3
 ```
 
 ## 🚀 Começando
@@ -255,12 +260,20 @@ make run
 
 **Legenda:** `. = Água (0)`, `N = Navio (3)`, `X = Habilidade (5)`
 
+## 👨‍💻 Autor
+
+**Abner Magalhães**
+
+- **GitHub:** [github.com/abner-magal](https://github.com/abner-magal)
+- **LinkedIn:** [linkedin.com/in/abner-magalhaes-](https://www.linkedin.com/in/abner-magalhaes-/)
+
 ## 📞 Suporte
 
 Para dúvidas ou problemas:
 1. Verifique os arquivos de especificação em `Anotações do Desafio/`
 2. Revise os comentários no código
 3. Teste a compilação com `gcc -Wall`
+4. Abra uma issue no [GitHub](https://github.com/abner-magal)
 
 ---
 

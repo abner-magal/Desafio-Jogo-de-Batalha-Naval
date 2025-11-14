@@ -8,7 +8,7 @@
  *           Mantém 4 navios do nível anterior e adiciona visualização
  *           dinâmica das áreas de efeito usando matrizes de habilidade.
  * 
- * Autor: Desafio Jogo de Batalha Naval
+ * Autor: Abner Magalhães
  * Data: Novembro 2025
  * 
  * =====================================================================

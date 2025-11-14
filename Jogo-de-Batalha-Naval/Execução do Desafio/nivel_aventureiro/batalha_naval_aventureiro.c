@@ -7,7 +7,7 @@
  *           navios posicionados na diagonal. Total de 4 navios:
  *           2 navios horizontais/verticais + 2 navios diagonais.
  * 
- * Autor: Desafio Jogo de Batalha Naval
+ * Autor: Abner Magalhães
  * Data: Novembro 2025
  * 
  * =====================================================================

@@ -6,7 +6,7 @@
  * Objetivo: Criar um jogo de Batalha Naval básico com posicionamento
  *           de navios em um tabuleiro 10x10.
  * 
- * Autor: Desafio Jogo de Batalha Naval
+ * Autor: Abner Magalhães
  * Data: Novembro 2025
  * 
  * =====================================================================
