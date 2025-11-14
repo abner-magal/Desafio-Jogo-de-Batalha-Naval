@@ -1,0 +1,104 @@
+# =====================================================================
+# .gitignore - Desafio Jogo de Batalha Naval
+# =====================================================================
+# 
+# Este arquivo define quais arquivos e pastas devem ser ignorados
+# pelo Git (não devem ser versionados)
+#
+# =====================================================================
+
+# ==================== ARQUIVOS COMPILADOS ====================
+# Executáveis
+*.out
+*.exe
+*.o
+*.obj
+
+# Executáveis específicos do projeto
+batalha_naval_novato
+batalha_naval_aventureiro
+batalha_naval_mestre
+
+# ==================== ARQUIVOS TEMPORÁRIOS ====================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+
+# ==================== IDEs E EDITORES ====================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Vim
+.vim/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Visual Studio
+.vs/
+*.sln.DotSettings
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==================== SISTEMA OPERACIONAL ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# ==================== LOGS ====================
+*.log
+*.logs
+
+# ==================== DEPENDÊNCIAS (se aplicável) ====================
+# C/C++
+*.a
+*.so
+*.dylib
+*.dll
+
+# ==================== BUILD E DISTRIBUIÇÃO ====================
+build/
+dist/
+bin/
+lib/
+*.tar.gz
+*.zip
+
+# ==================== ARQUIVOS ESPECÍFICOS ====================
+# Backup de documentação
+*.bak
+*.backup
+
+# Testes de saída
+output.txt
+result.txt
+
+# =====================================================================
+# FIM DO .gitignore
+# =====================================================================
